@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Touch Toggle</string>
+    <string name="service_desc">Lets a long-press on your remote buttons turn touch controls on or off.</string>
+</resources>
